@@ -60,3 +60,7 @@ Para ninguém tomar kick ou ban:
 ## Como contribuir
 
 Mudou alguma bind ou achou uma lineup boa? Abra um pull request ou mande para quem cuida do repositório. Lineups novas entram na tabela do mapa em `lineups/`.
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
